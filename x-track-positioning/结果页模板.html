@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的 X 赛道定位报告</title>
+<style>
+:root{
+  --bg:#1c1c1e; --bg2:#232325; --card:#2c2c2e; --card2:#333335;
+  --ink:#f2f2f2; --sub:#9a9aa0; --line:#3a3a3c;
+  --yellow:#f5f04a;
+  --shadow:0 12px 40px rgba(0,0,0,.45);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg); color:var(--ink); min-height:100vh;
+  padding:40px 16px 80px; line-height:1.7;
+}
+.wrap{max-width:720px;margin:0 auto}
+.topbar{display:flex;align-items:center;gap:12px;margin-bottom:30px}
+.logo{width:40px;height:40px;border-radius:12px;background:var(--yellow);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;color:#111}
+.brand{font-size:16px;font-weight:700}
+.brand small{display:block;font-weight:400;color:var(--sub);font-size:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px 28px;box-shadow:var(--shadow)}
+.result-title{font-size:28px;font-weight:800;margin-bottom:6px}
+.result-sub{font-size:14px;color:var(--sub);margin-bottom:30px}
+.block{margin-bottom:26px}
+.block h3{font-size:16px;font-weight:700;margin-bottom:14px;color:var(--yellow);display:flex;align-items:center;gap:8px}
+.block h3::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--yellow);display:inline-block}
+.pos{background:rgba(245,240,74,.08);border:1px solid var(--line);border-radius:14px;padding:18px 20px;font-size:17px;line-height:1.7}
+.pos b{color:var(--yellow)}
+.track{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:12px}
+.track .t-name{font-size:17px;font-weight:700;margin-bottom:10px}
+.track .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.track .tag{font-size:12px;padding:2px 10px;border-radius:99px;background:rgba(245,240,74,.14);color:var(--yellow)}
+.track p{font-size:14px;color:var(--sub)}
+.acct{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:12px}
+.acct .a-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.acct .badge{font-size:12px;background:var(--yellow);color:#111;padding:2px 10px;border-radius:6px;font-weight:700}
+.acct .name{font-size:18px;font-weight:700;color:var(--yellow)}
+.acct .id{font-size:14px;color:var(--sub);font-family:ui-monospace,monospace}
+.acct .bio{font-size:14px;line-height:1.7;color:var(--ink);background:rgba(0,0,0,.2);border-radius:10px;padding:12px 14px}
+.topic{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}
+.topic:last-child{border-bottom:none}
+.topic .idx{color:var(--yellow);font-weight:700;min-width:28px;text-align:right;flex-shrink:0}
+.topic .src{color:var(--sub);font-size:12px;margin-left:auto;white-space:nowrap;align-self:center;background:rgba(0,0,0,.18);padding:2px 9px;border-radius:6px;flex-shrink:0}
+.foot{margin-top:36px;text-align:center;font-size:12px;color:var(--sub)}
+@media(max-width:560px){
+  .result-title{font-size:24px}
+  .topic .src{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div class="logo">唐</div>
+    <div class="brand">X 赛道定位报告<small>唐门三叔 · X 自媒体训练营</small></div>
+  </div>
+
+  <div class="card">
+    <div class="result-title">我的赛道定位报告</div>
+    <div class="result-sub">12 问答完了，这是你的定位。记住，定位不是一次定死，复盘随时能调。</div>
+
+    <!-- 【一句话定位】 -->
+    <div class="block">
+      <h3>一句话定位</h3>
+      <div class="pos"><!--POS--></div>
+    </div>
+
+    <!-- 【推荐赛道】 -->
+    <div class="block">
+      <h3>这条赛道为什么你能坚持</h3>
+      <!--TRACK-->
+    </div>
+
+    <!-- 【账号三件套】 -->
+    <div class="block">
+      <h3>账号三件套（挑一个先用起来）</h3>
+      <!--ACCOUNT-->
+    </div>
+
+    <!-- 【选题清单】 -->
+    <div class="block">
+      <h3>20 条选题，照这个发就行</h3>
+      <!--TOPICS-->
+    </div>
+
+    <!-- 【发布节奏】 -->
+    <div class="block">
+      <h3>发布节奏</h3>
+      <div class="pos"><!--RHYTHM--></div>
+    </div>
+
+    <!-- 【三叔收尾】 -->
+    <div class="block">
+      <h3>最后跟你说一句</h3>
+      <div class="pos">别把定位当考试，它是帮你少走弯路的起点。先发出去，边发边调，别等「想清楚」才动手。有卡点了，随时回来找我。</div>
+    </div>
+  </div>
+
+  <div class="foot">唐门三叔 · X 自媒体训练营</div>
+</div>
+</body>
+</html>
